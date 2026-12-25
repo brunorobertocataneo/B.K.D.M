@@ -7,9 +7,10 @@ function createHeart() {
   heart.src = 'logo.webp';  
   heart.className = 'heart';
   heart.alt = '';
-  heart.style.left = Math.random() * window.innerWidth + 'px';  
   heart.style.animationDuration = (3 + Math.random() * 2) + 's'; 
   const size = 20 + Math.random() * 30;
+  const horizontalSpace = Math.max(0, window.innerWidth - size);
+  heart.style.left = Math.random() * horizontalSpace + 'px';
   heart.style.width = size + 'px';
   heart.style.height = size + 'px';
 
