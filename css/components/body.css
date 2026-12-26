@@ -105,3 +105,35 @@ button:hover {
     transform: none;
   }
 }
+
+@media (max-width: 640px), (max-height: 650px) {
+  body {
+    min-height: 100vh;
+    height: auto;
+    flex-direction: column;
+    justify-content: flex-start;
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+
+  .container {
+    position: static;
+    box-sizing: border-box;
+    padding: 24px 16px 0;
+  }
+
+  .message {
+    font-size: clamp(2rem, 7vw, 3rem);
+  }
+
+  .texto {
+    max-width: 100%;
+    font-size: clamp(1.125rem, 4vw, 1.75rem);
+  }
+
+  button {
+    position: relative;
+    bottom: auto;
+    margin: 24px 16px;
+  }
+}
