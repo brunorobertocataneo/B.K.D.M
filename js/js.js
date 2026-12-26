@@ -3,6 +3,8 @@ const startLabel = heartButton.textContent;
 let heartInterval = null;
 
 function createHeart() {
+  if (document.hidden) return;
+
   const heart = document.createElement('img');
   heart.src = 'logo.webp';  
   heart.className = 'heart';
